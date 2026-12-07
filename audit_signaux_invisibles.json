@@ -1,7 +1,7 @@
 [
   {
     "url": "https://dewillermin.fr/",
-    "checked_at": "2026-11-30T14:38:43.480558+00:00",
+    "checked_at": "2026-12-07T14:19:17.656537+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -24,12 +24,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://dewillermin.fr/#organization\",\"name\":\"Concessionnaire de Willermin - Voitures Neuves et d\\u0027Occasion\",\"url\":\"https://dewillermin.fr/\",\"logo\":\"https://dewillermin.fr/img/logo-dewillermin-b-solo-alpha.webp\",\"image\":\"https://dewillermin.fr/img/logo-dewillermin-b-solo-alpha.webp\",\"description\":\"Venez dÃ©couvrir notre gamme de vÃ©hicules neufs et d\\u0027occasion Mercedes-Benz, MG Motor, Mitsubishi et Westfalia. Essai sur rendez-vous et service aprÃ¨s-vente\",\"priceRange\":\"2\\u202F500 â¬ - 1\\u202F014\\u202F000 â¬\",\"telephone\":\"\\u002B33491808940\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"108 Boulevard de Pont de Vivaux\",\"postalCode\":\"13010\",\"addressLocality\":\"Marseille\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.instagram.com/groupe_dewillermin\",\"https://www.linkedin.com/company/dewillermin/\",\"https://www.youtube.com/c/groupedewillermin/videos\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Marseille\"},{\"@type\":\"City\",\"name\":\"Romans-sur-IsÃ¨re\"},{\"@type\":\"City\",\"name\":\"Pertuis\"},{\"@type\":\"City\",\"name\":\"Carpentras\"},{\"@type\":\"City\",\"name\":\"FOURQUES\"},{\"@type\":\"City\",\"name\":\"Gajan\"},{\"@type\":\"City\",\"name\":\"Aix-en-Provence\"},{\"@type\":\"City\",\"name\":\"Aubenas\"},{\"@type\":\"City\",\"name\":\"MontÃ©limar\"},{\"@type\":\"City\",\"name\":\"Avignon\"},{\"@type\":\"City\",\"name\":\"Salon-de-Provence\"},{\"@type\":\"City\",\"name\":\"SAINT-ANDIOL\"},{\"@type\":\"City\",\"name\":\"Arles\"},{\"@type\":\"City\",\"name\":\"Vitrolles\"},{\"@type\":\"City\",\"name\":\"Orange\"},{\"@type\":\"City\",\"name\":\"Valence\"},{\"@type\":\"City\",\"name\":\"Cavaillon\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://dewillermin.fr/concessions/masa-agriculture-avignon#dealer\",\"name\":\"MASA Agriculture Avignon\",\"url\":\"https://dewillermin.fr/concessions/masa-agriculture-avignon\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/dewillermin/concessions/concessions_class_andiol_632797665.webp\",\"telephone\":\"\\u002B33490951000\",\"email\":\"contact@dewillermin.fr\",\"priceRange\":\"2\\u202F500 â¬"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://dewillermin.fr/#organization\",\"name\":\"Concessionnaire de Willermin - Voitures Neuves et d\\u0027Occasion\",\"url\":\"https://dewillermin.fr/\",\"logo\":\"https://dewillermin.fr/img/logo-dewillermin-b-solo-alpha.webp\",\"image\":\"https://dewillermin.fr/img/logo-dewillermin-b-solo-alpha.webp\",\"description\":\"Venez dÃ©couvrir notre gamme de vÃ©hicules neufs et d\\u0027occasion Mercedes-Benz, MG Motor, Mitsubishi et Westfalia. Essai sur rendez-vous et service aprÃ¨s-vente\",\"priceRange\":\"2\\u202F400 â¬ - 1\\u202F014\\u202F000 â¬\",\"telephone\":\"\\u002B33491808940\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"108 Boulevard de Pont de Vivaux\",\"postalCode\":\"13010\",\"addressLocality\":\"Marseille\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.instagram.com/groupe_dewillermin\",\"https://www.linkedin.com/company/dewillermin/\",\"https://www.youtube.com/c/groupedewillermin/videos\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Marseille\"},{\"@type\":\"City\",\"name\":\"Romans-sur-IsÃ¨re\"},{\"@type\":\"City\",\"name\":\"Pertuis\"},{\"@type\":\"City\",\"name\":\"Carpentras\"},{\"@type\":\"City\",\"name\":\"FOURQUES\"},{\"@type\":\"City\",\"name\":\"Gajan\"},{\"@type\":\"City\",\"name\":\"Aix-en-Provence\"},{\"@type\":\"City\",\"name\":\"Aubenas\"},{\"@type\":\"City\",\"name\":\"MontÃ©limar\"},{\"@type\":\"City\",\"name\":\"SAINT-ANDIOL\"},{\"@type\":\"City\",\"name\":\"Vitrolles\"},{\"@type\":\"City\",\"name\":\"Orange\"},{\"@type\":\"City\",\"name\":\"Avignon\"},{\"@type\":\"City\",\"name\":\"Arles\"},{\"@type\":\"City\",\"name\":\"Salon-de-Provence\"},{\"@type\":\"City\",\"name\":\"Valence\"},{\"@type\":\"City\",\"name\":\"Cavaillon\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://dewillermin.fr/concessions/masa-agriculture-avignon#dealer\",\"name\":\"MASA Agriculture Avignon\",\"url\":\"https://dewillermin.fr/concessions/masa-agriculture-avignon\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/dewillermin/concessions/concessions_class_andiol_632797665.webp\",\"telephone\":\"\\u002B33490951000\",\"email\":\"contact@dewillermin.fr\",\"priceRange\":\"2\\u202F400 â¬"
     ]
   },
   {
     "url": "https://mg-dewillermin.fr/",
-    "checked_at": "2026-11-30T14:38:45.130923+00:00",
+    "checked_at": "2026-12-07T14:19:20.174878+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -57,7 +57,7 @@
   },
   {
     "url": "https://mercedes-benz-dewillermin.fr/",
-    "checked_at": "2026-11-30T14:38:46.809547+00:00",
+    "checked_at": "2026-12-07T14:19:22.047417+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -80,12 +80,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://mercedes-benz-dewillermin.fr/#organization\",\"name\":\"Concessionnaire Mercedes-Benz\",\"url\":\"https://mercedes-benz-dewillermin.fr/\",\"logo\":\"https://mercedes-benz-dewillermin.fr/img/logo-etoile-mercedes-benz.jpg\",\"image\":\"https://mercedes-benz-dewillermin.fr/img/logo-etoile-mercedes-benz.jpg\",\"description\":\"Distributeur officiel Mercedes-Benz dans le Sud-Est avec 18 concessions. VÃ©hicules neufs, occasions \\u0026 service d\\u0027entretien Ã  Marseille, Avignon, NÃ®mes \\u0026 Valence.\",\"priceRange\":\"16\\u202F490 â¬ - 1\\u202F014\\u202F000 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Mercedes-Benz\"},\"parentOrganization\":{\"@id\":\"https://dewillermin.fr/#organization\"},\"telephone\":\"\\u002B33491808940\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"108 boulevard de Pont de Vivaux\",\"postalCode\":\"13010\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/mercedes.dewillermin\",\"https://www.instagram.com/mercedes_dewillermin/\",\"https://www.linkedin.com/company/dewillermin\",\"https://www.tiktok.com/@groupe_dewillermin\",\"https://www.youtube.com/@mercedesdewillermin?sub_confirmation=1\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"MONTELIMAR\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://mercedes-benz-dewillermin.fr/concessions/aix-en-provence#dealer\",\"name\":\"Mercedes-Benz | Aix-en-Provence\",\"url\":\"https://mercedes-benz-dewillermin.fr/concessions/aix-en-provence\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/mercedes-dw/concessions/Concession_Mercedes_Benz_Aix_1786193702.webp\",\"telephone\":\"\\u002B33442525510\",\"priceRange\":\"16\\u202F490 â¬ - 1\\u202F014\\u202F000 â¬\",\"parentOrganization\":{\"@id\":\"https://mercedes-benz-dewillermin.fr/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"Mercedes-Benz\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"3 route de Galice\",\"postalCode\":\"13100\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"43.52858\",\"longitude\":\"5.43571\"}},{\"@type\":\"AutoDealer"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://mercedes-benz-dewillermin.fr/#organization\",\"name\":\"Concessionnaire Mercedes-Benz\",\"url\":\"https://mercedes-benz-dewillermin.fr/\",\"logo\":\"https://mercedes-benz-dewillermin.fr/img/logo-etoile-mercedes-benz.jpg\",\"image\":\"https://mercedes-benz-dewillermin.fr/img/logo-etoile-mercedes-benz.jpg\",\"description\":\"Distributeur officiel Mercedes-Benz dans le Sud-Est avec 18 concessions. VÃ©hicules neufs, occasions \\u0026 service d\\u0027entretien Ã  Marseille, Avignon, NÃ®mes \\u0026 Valence.\",\"priceRange\":\"17\\u202F500 â¬ - 1\\u202F014\\u202F000 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Mercedes-Benz\"},\"parentOrganization\":{\"@id\":\"https://dewillermin.fr/#organization\"},\"telephone\":\"\\u002B33491808940\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"108 boulevard de Pont de Vivaux\",\"postalCode\":\"13010\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/mercedes.dewillermin\",\"https://www.instagram.com/mercedes_dewillermin/\",\"https://www.linkedin.com/company/dewillermin\",\"https://www.tiktok.com/@groupe_dewillermin\",\"https://www.youtube.com/@mercedesdewillermin?sub_confirmation=1\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"MONTELIMAR\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://mercedes-benz-dewillermin.fr/concessions/aix-en-provence#dealer\",\"name\":\"Mercedes-Benz | Aix-en-Provence\",\"url\":\"https://mercedes-benz-dewillermin.fr/concessions/aix-en-provence\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/mercedes-dw/concessions/Concession_Mercedes_Benz_Aix_1786193702.webp\",\"telephone\":\"\\u002B33442525510\",\"priceRange\":\"17\\u202F500 â¬ - 1\\u202F014\\u202F000 â¬\",\"parentOrganization\":{\"@id\":\"https://mercedes-benz-dewillermin.fr/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"Mercedes-Benz\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"3 route de Galice\",\"postalCode\":\"13100\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"43.52858\",\"longitude\":\"5.43571\"}},{\"@type\":\"AutoDealer"
     ]
   },
   {
     "url": "https://smart-dewillermin.fr/",
-    "checked_at": "2026-11-30T14:38:48.822888+00:00",
+    "checked_at": "2026-12-07T14:19:23.955645+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -112,7 +112,7 @@
   },
   {
     "url": "https://mercedes-huillier.fr/",
-    "checked_at": "2026-11-30T14:38:50.435712+00:00",
+    "checked_at": "2026-12-07T14:19:25.819547+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -134,12 +134,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://mercedes-huillier.fr/#organization\",\"name\":\"Gamme Mercedes-Benz Huillier\",\"url\":\"https://mercedes-huillier.fr/\",\"logo\":\"https://mercedes-huillier.fr/img/logo-etoile-mercedes-benz.jpg\",\"image\":\"https://mercedes-huillier.fr/img/logo-etoile-mercedes-benz.jpg\",\"description\":\"Explorez lâunivers Mercedes-Benz chez Huillier : berlines, SUV, modÃ¨les hybrides et Ã©lectriques alliant luxe, innovation, technologie et performance.\",\"priceRange\":\"15\\u202F240 â¬ - 214\\u202F990 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Mercedes-Benz\"},\"telephone\":\"\\u002B33479385757\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Z.A.C. du Bois de lâIle\",\"postalCode\":\"73460\",\"addressLocality\":\"Tournon-Frontenex\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/MercedesBenz.Huillier/\",\"https://www.instagram.com/mercedes_huillier/\",\"https://www.linkedin.com/company/mercedes-benz-huillier/\",\"https://youtube.com/@groupehuillier?si=RFSfEGPuP3FGGWaX\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Sisteron\"},{\"@type\":\"City\",\"name\":\"Gap\"},{\"@type\":\"City\",\"name\":\"Manosque\"},{\"@type\":\"City\",\"name\":\"ChambÃ©ry\"},{\"@type\":\"City\",\"name\":\"Argonay\"},{\"@type\":\"City\",\"name\":\"Ayse\"},{\"@type\":\"City\",\"name\":\"Anthy-sur-LÃ©man\"},{\"@type\":\"City\",\"name\":\"Fontanil-Cornillon\"},{\"@type\":\"City\",\"name\":\"GiÃ¨res\"},{\"@type\":\"City\",\"name\":\"Saint-ÃgrÃ¨ve\"},{\"@type\":\"City\",\"name\":\"Tournon-Frontenex\"},{\"@type\":\"City\",\"name\":\"Nivolas-Vermelle\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://mercedes-huillier.fr/concessions/mercedes-benz-albertville#dealer\",\"name\":\"Mercedes-Benz Albertville\",\"url\":\"https://mercedes-huillier.fr/concessions/mercedes-benz-albertville\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/mercedes-huillier/concessions/ALBERTVILLE_Grande_1621142147.webp\",\"telephone\":\"\\u002B33479385757\",\"priceRange\":\"15\\u202F240 â¬ - 214\\u202F990 â¬\",\"parentOrganization\":{\"@id\":\"https://mercedes-huillier.fr/#organization\"},\"brand\":{\"@t"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://mercedes-huillier.fr/#organization\",\"name\":\"Gamme Mercedes-Benz Huillier\",\"url\":\"https://mercedes-huillier.fr/\",\"logo\":\"https://mercedes-huillier.fr/img/logo-etoile-mercedes-benz.jpg\",\"image\":\"https://mercedes-huillier.fr/img/logo-etoile-mercedes-benz.jpg\",\"description\":\"Explorez lâunivers Mercedes-Benz chez Huillier : berlines, SUV, modÃ¨les hybrides et Ã©lectriques alliant luxe, innovation, technologie et performance.\",\"priceRange\":\"15\\u202F000 â¬ - 214\\u202F990 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Mercedes-Benz\"},\"telephone\":\"\\u002B33479385757\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Z.A.C. du Bois de lâIle\",\"postalCode\":\"73460\",\"addressLocality\":\"Tournon-Frontenex\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/MercedesBenz.Huillier/\",\"https://www.instagram.com/mercedes_huillier/\",\"https://www.linkedin.com/company/mercedes-benz-huillier/\",\"https://youtube.com/@groupehuillier?si=RFSfEGPuP3FGGWaX\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Sisteron\"},{\"@type\":\"City\",\"name\":\"Gap\"},{\"@type\":\"City\",\"name\":\"Manosque\"},{\"@type\":\"City\",\"name\":\"ChambÃ©ry\"},{\"@type\":\"City\",\"name\":\"Argonay\"},{\"@type\":\"City\",\"name\":\"Ayse\"},{\"@type\":\"City\",\"name\":\"Anthy-sur-LÃ©man\"},{\"@type\":\"City\",\"name\":\"Fontanil-Cornillon\"},{\"@type\":\"City\",\"name\":\"GiÃ¨res\"},{\"@type\":\"City\",\"name\":\"Saint-ÃgrÃ¨ve\"},{\"@type\":\"City\",\"name\":\"Tournon-Frontenex\"},{\"@type\":\"City\",\"name\":\"Nivolas-Vermelle\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://mercedes-huillier.fr/concessions/mercedes-benz-albertville#dealer\",\"name\":\"Mercedes-Benz Albertville\",\"url\":\"https://mercedes-huillier.fr/concessions/mercedes-benz-albertville\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/mercedes-huillier/concessions/ALBERTVILLE_Grande_1621142147.webp\",\"telephone\":\"\\u002B33479385757\",\"priceRange\":\"15\\u202F000 â¬ - 214\\u202F990 â¬\",\"parentOrganization\":{\"@id\":\"https://mercedes-huillier.fr/#organization\"},\"brand\":{\"@t"
     ]
   },
   {
     "url": "https://fordtrucks-huillier.fr/",
-    "checked_at": "2026-11-30T14:38:52.058011+00:00",
+    "checked_at": "2026-12-07T14:19:27.673839+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -166,7 +166,7 @@
   },
   {
     "url": "https://vehicules-speciaux-huillier.fr/",
-    "checked_at": "2026-11-30T14:38:53.650429+00:00",
+    "checked_at": "2026-12-07T14:19:29.625609+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -193,7 +193,7 @@
   },
   {
     "url": "https://hamecher.fr/",
-    "checked_at": "2026-11-30T14:38:55.232278+00:00",
+    "checked_at": "2026-12-07T14:19:31.463107+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -220,7 +220,7 @@
   },
   {
     "url": "https://mercedes-hamecher.fr/",
-    "checked_at": "2026-11-30T14:38:56.811523+00:00",
+    "checked_at": "2026-12-07T14:19:33.453008+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -247,7 +247,7 @@
   },
   {
     "url": "https://mg-hamecher.fr/",
-    "checked_at": "2026-11-30T14:38:58.390537+00:00",
+    "checked_at": "2026-12-07T14:19:35.281698+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -274,7 +274,7 @@
   },
   {
     "url": "https://mercedes-chevalley.ch/",
-    "checked_at": "2026-11-30T14:38:59.984794+00:00",
+    "checked_at": "2026-12-07T14:19:37.279827+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -296,12 +296,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://mercedes-chevalley.ch/#organization\",\"name\":\"Mercedes-Benz\",\"url\":\"https://mercedes-chevalley.ch/\",\"logo\":\"https://mercedes-chevalley.ch/img/logo-etoile-mercedes-benz.jpg\",\"image\":\"https://mercedes-chevalley.ch/img/logo-etoile-mercedes-benz.jpg\",\"description\":\"DÃ©couvrez nos vÃ©hicules neufs \\u0026 d\\u0027occasion ainsi que nos prestations de services aprÃ¨s-vente Mercedes-Benz Groupe Chevalley de GenÃ¨ve Ã  Nyon\",\"priceRange\":\"18\\u202F900 â¬ - 965\\u202F150 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Mercedes-Benz\"},\"parentOrganization\":{\"@id\":\"https://groupe-chevalley.ch/#organization\"},\"telephone\":\"41 22 531 01 35\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Avenue des Morgines 26\",\"postalCode\":\"1213\",\"addressLocality\":\"Petit-Lancy\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/MercedesGroupeChevalley\",\"https://www.instagram.com/mercedeschevalley/\",\"https://www.linkedin.com/company/groupe-andre-chevalley\",\"https://www.tiktok.com/@groupechevalley\",\"https://www.youtube.com/user/groupechevalley\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Cointrin\"},{\"@type\":\"City\",\"name\":\"Nyon\"},{\"@type\":\"City\",\"name\":\"GenÃ¨ve\"},{\"@type\":\"City\",\"name\":\"Petit-Lancy\"},{\"@type\":\"City\",\"name\":\"Carouge\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://mercedes-chevalley.ch/concessions/garage-grimm-centre#dealer\",\"name\":\"Garage Grimm Centre\",\"url\":\"https://mercedes-chevalley.ch/concessions/garage-grimm-centre\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/chevalley/concessions/mercedes_garage_grimm_header_254672891.webp\",\"telephone\":\"41 22 531 01 35\",\"email\":\"ccc@andre-chevalley.ch\",\"priceRange\":\"18\\u202F900 â¬ - 965\\u202F150 â¬\",\"parentOrganization\":{\"@id\":\"https://mercedes-chevalley.ch/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"Mercedes-Benz\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Avenue des Morgines 26\",\"postalCode\":\"1213\",\"addressLocality\":\"Petit-Lancy\",\"addressCountr"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://mercedes-chevalley.ch/#organization\",\"name\":\"Mercedes-Benz\",\"url\":\"https://mercedes-chevalley.ch/\",\"logo\":\"https://mercedes-chevalley.ch/img/logo-etoile-mercedes-benz.jpg\",\"image\":\"https://mercedes-chevalley.ch/img/logo-etoile-mercedes-benz.jpg\",\"description\":\"DÃ©couvrez nos vÃ©hicules neufs \\u0026 d\\u0027occasion ainsi que nos prestations de services aprÃ¨s-vente Mercedes-Benz Groupe Chevalley de GenÃ¨ve Ã  Nyon\",\"priceRange\":\"17\\u202F900 â¬ - 965\\u202F150 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Mercedes-Benz\"},\"parentOrganization\":{\"@id\":\"https://groupe-chevalley.ch/#organization\"},\"telephone\":\"41 22 531 01 35\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Avenue des Morgines 26\",\"postalCode\":\"1213\",\"addressLocality\":\"Petit-Lancy\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/MercedesGroupeChevalley\",\"https://www.instagram.com/mercedeschevalley/\",\"https://www.linkedin.com/company/groupe-andre-chevalley\",\"https://www.tiktok.com/@groupechevalley\",\"https://www.youtube.com/user/groupechevalley\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Cointrin\"},{\"@type\":\"City\",\"name\":\"Nyon\"},{\"@type\":\"City\",\"name\":\"GenÃ¨ve\"},{\"@type\":\"City\",\"name\":\"Petit-Lancy\"},{\"@type\":\"City\",\"name\":\"Carouge\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://mercedes-chevalley.ch/concessions/garage-grimm-centre#dealer\",\"name\":\"Garage Grimm Centre\",\"url\":\"https://mercedes-chevalley.ch/concessions/garage-grimm-centre\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/chevalley/concessions/mercedes_garage_grimm_header_254672891.webp\",\"telephone\":\"41 22 531 01 35\",\"email\":\"ccc@andre-chevalley.ch\",\"priceRange\":\"17\\u202F900 â¬ - 965\\u202F150 â¬\",\"parentOrganization\":{\"@id\":\"https://mercedes-chevalley.ch/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"Mercedes-Benz\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Avenue des Morgines 26\",\"postalCode\":\"1213\",\"addressLocality\":\"Petit-Lancy\",\"addressCountr"
     ]
   },
   {
     "url": "https://hyundai-chevalley.ch/",
-    "checked_at": "2026-11-30T14:39:01.901254+00:00",
+    "checked_at": "2026-12-07T14:19:38.988462+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -328,7 +328,7 @@
   },
   {
     "url": "https://volvo-chevalley.ch/",
-    "checked_at": "2026-11-30T14:39:03.614370+00:00",
+    "checked_at": "2026-12-07T14:19:40.709140+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -355,7 +355,7 @@
   },
   {
     "url": "https://nissan-chevalley.ch/",
-    "checked_at": "2026-11-30T14:39:05.336651+00:00",
+    "checked_at": "2026-12-07T14:19:42.403807+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -377,12 +377,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://nissan-chevalley.ch/#organization\",\"name\":\"Nissan GenÃ¨ve\",\"url\":\"https://nissan-chevalley.ch/\",\"logo\":\"https://nissan-chevalley.ch/img/nissan-logo.svg\",\"image\":\"https://nissan-chevalley.ch/img/nissan-logo.svg\",\"description\":\"DÃ©couvrez notre sÃ©lection de vÃ©hicules neufs \\u0026 d\\u0027occasion ainsi que nos prestations de services aprÃ¨s-vente Nissan dans notre garage Autos Carouge, GenÃ¨ve\",\"priceRange\":\"14\\u202F900 â¬ - 46\\u202F855 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Nissan\"},\"parentOrganization\":{\"@id\":\"https://groupe-chevalley.ch/#organization\"},\"telephone\":\"\\u002B41225310134\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Route de Saint-Julien 46\",\"postalCode\":\"1227\",\"addressLocality\":\"Carouge\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/NissanCentre\",\"https://www.instagram.com/nissanchevalley\",\"https://www.linkedin.com/company/5173228\",\"https://www.tiktok.com/@groupechevalley\",\"https://www.youtube.com/playlist?list=PLUNJaOh0jgnRmXI9rSWb1HkJrngLjBvhA\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Carouge\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://nissan-chevalley.ch/concessions/nissan-autos-carouge#dealer\",\"name\":\"Autos Carouge\",\"url\":\"https://nissan-chevalley.ch/concessions/nissan-autos-carouge\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/nissan-chevalley/concessions/Photo_Concession_Auto_Carouge_Nissan_20261001130413.webp\",\"telephone\":\"\\u002B41225310134\",\"email\":\"ccc@andre-chevalley.ch\",\"priceRange\":\"14\\u202F900 â¬ - 46\\u202F855 â¬\",\"parentOrganization\":{\"@id\":\"https://nissan-chevalley.ch/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"Nissan\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Route de Saint-Julien 46\",\"postalCode\":\"1227\",\"addressLocality\":\"Carouge\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"46.17685\",\"longitude\":\"6.13236\"}}]},{\"@type\":\"WebSite\",\"@id\":\"https://nissan-chevalley.ch/#website\",\"url\":\"https:"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://nissan-chevalley.ch/#organization\",\"name\":\"Nissan GenÃ¨ve\",\"url\":\"https://nissan-chevalley.ch/\",\"logo\":\"https://nissan-chevalley.ch/img/nissan-logo.svg\",\"image\":\"https://nissan-chevalley.ch/img/nissan-logo.svg\",\"description\":\"DÃ©couvrez notre sÃ©lection de vÃ©hicules neufs \\u0026 d\\u0027occasion ainsi que nos prestations de services aprÃ¨s-vente Nissan dans notre garage Autos Carouge, GenÃ¨ve\",\"priceRange\":\"14\\u202F900 â¬ - 49\\u202F440 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Nissan\"},\"parentOrganization\":{\"@id\":\"https://groupe-chevalley.ch/#organization\"},\"telephone\":\"\\u002B41225310134\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Route de Saint-Julien 46\",\"postalCode\":\"1227\",\"addressLocality\":\"Carouge\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/NissanCentre\",\"https://www.instagram.com/nissanchevalley\",\"https://www.linkedin.com/company/5173228\",\"https://www.tiktok.com/@groupechevalley\",\"https://www.youtube.com/playlist?list=PLUNJaOh0jgnRmXI9rSWb1HkJrngLjBvhA\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Carouge\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://nissan-chevalley.ch/concessions/nissan-autos-carouge#dealer\",\"name\":\"Autos Carouge\",\"url\":\"https://nissan-chevalley.ch/concessions/nissan-autos-carouge\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/nissan-chevalley/concessions/Photo_Concession_Auto_Carouge_Nissan_20261001130413.webp\",\"telephone\":\"\\u002B41225310134\",\"email\":\"ccc@andre-chevalley.ch\",\"priceRange\":\"14\\u202F900 â¬ - 49\\u202F440 â¬\",\"parentOrganization\":{\"@id\":\"https://nissan-chevalley.ch/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"Nissan\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Route de Saint-Julien 46\",\"postalCode\":\"1227\",\"addressLocality\":\"Carouge\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"46.17685\",\"longitude\":\"6.13236\"}}]},{\"@type\":\"WebSite\",\"@id\":\"https://nissan-chevalley.ch/#website\",\"url\":\"https:"
     ]
   },
   {
     "url": "https://smart-chevalley.ch/",
-    "checked_at": "2026-11-30T14:39:07.137335+00:00",
+    "checked_at": "2026-12-07T14:19:44.142456+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -404,12 +404,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://smart-chevalley.ch/#organization\",\"name\":\"smart Groupe Chevalley - Véhicules neufs et occasions\",\"url\":\"https://smart-chevalley.ch/\",\"logo\":\"https://smart-chevalley.ch/img/smart-logo.svg\",\"image\":\"https://smart-chevalley.ch/img/smart-logo.svg\",\"description\":\"Réservez un essai et découvrez tous les avantages de la conduite électrique. Roulez vers l’avenir avec la smart #1 ou #3 100% électrique à Genève\",\"priceRange\":\"13\\u202F900 € - 39\\u202F900 €\",\"brand\":{\"@type\":\"Brand\",\"name\":\"smart\"},\"parentOrganization\":{\"@id\":\"https://groupe-chevalley.ch/#organization\"},\"telephone\":\"\\u002B33228277111\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Chemin de la Marbrerie 1\",\"postalCode\":\"1227\",\"addressLocality\":\"Carouge\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/smartchevalley\",\"https://www.instagram.com/smartchevalley\",\"https://www.linkedin.com/company/groupe-andre-chevalley\",\"https://www.tiktok.com/@groupechevalley\",\"https://www.youtube.com/groupechevalley\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Carouge\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://smart-chevalley.ch/concessions/marbrerie#dealer\",\"name\":\"Garage de la Marbrerie\",\"url\":\"https://smart-chevalley.ch/concessions/marbrerie\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/smart-chevalley/concessions/garage_de_la_Marbrerie_1582701965.webp\",\"telephone\":\"\\u002B33228277111\",\"email\":\"ccc@andre-chevalley.ch\",\"priceRange\":\"13\\u202F900 € - 39\\u202F900 €\",\"parentOrganization\":{\"@id\":\"https://smart-chevalley.ch/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"smart\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Chemin de la Marbrerie 1\",\"postalCode\":\"1227\",\"addressLocality\":\"Carouge\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"46.18102\",\"longitude\":\"6.13467\"}}]},{\"@type\":\"WebSite\",\"@id\":\"https://smart-chevalley.ch/#website\",\"url\":\"https://smart-chevalley.ch/\",\"name\":\"smart Groupe Chevalley "
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://smart-chevalley.ch/#organization\",\"name\":\"smart Groupe Chevalley - Véhicules neufs et occasions\",\"url\":\"https://smart-chevalley.ch/\",\"logo\":\"https://smart-chevalley.ch/img/smart-logo.svg\",\"image\":\"https://smart-chevalley.ch/img/smart-logo.svg\",\"description\":\"Réservez un essai et découvrez tous les avantages de la conduite électrique. Roulez vers l’avenir avec la smart #1 ou #3 100% électrique à Genève\",\"priceRange\":\"34\\u202F900 € - 39\\u202F900 €\",\"brand\":{\"@type\":\"Brand\",\"name\":\"smart\"},\"parentOrganization\":{\"@id\":\"https://groupe-chevalley.ch/#organization\"},\"telephone\":\"\\u002B33228277111\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Chemin de la Marbrerie 1\",\"postalCode\":\"1227\",\"addressLocality\":\"Carouge\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/smartchevalley\",\"https://www.instagram.com/smartchevalley\",\"https://www.linkedin.com/company/groupe-andre-chevalley\",\"https://www.tiktok.com/@groupechevalley\",\"https://www.youtube.com/groupechevalley\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Carouge\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://smart-chevalley.ch/concessions/marbrerie#dealer\",\"name\":\"Garage de la Marbrerie\",\"url\":\"https://smart-chevalley.ch/concessions/marbrerie\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/smart-chevalley/concessions/garage_de_la_Marbrerie_1582701965.webp\",\"telephone\":\"\\u002B33228277111\",\"email\":\"ccc@andre-chevalley.ch\",\"priceRange\":\"34\\u202F900 € - 39\\u202F900 €\",\"parentOrganization\":{\"@id\":\"https://smart-chevalley.ch/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"smart\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Chemin de la Marbrerie 1\",\"postalCode\":\"1227\",\"addressLocality\":\"Carouge\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"46.18102\",\"longitude\":\"6.13467\"}}]},{\"@type\":\"WebSite\",\"@id\":\"https://smart-chevalley.ch/#website\",\"url\":\"https://smart-chevalley.ch/\",\"name\":\"smart Groupe Chevalley "
     ]
   },
   {
     "url": "https://mazda-chevalley.ch/",
-    "checked_at": "2026-11-30T14:39:08.912489+00:00",
+    "checked_at": "2026-12-07T14:19:45.932427+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -436,7 +436,7 @@
   },
   {
     "url": "https://bentley-chevalley.ch/",
-    "checked_at": "2026-11-30T14:39:10.616846+00:00",
+    "checked_at": "2026-12-07T14:19:47.638249+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -463,7 +463,7 @@
   },
   {
     "url": "https://groupe-chevalley.ch/",
-    "checked_at": "2026-11-30T14:39:12.325392+00:00",
+    "checked_at": "2026-12-07T14:19:49.359951+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -490,7 +490,7 @@
   },
   {
     "url": "https://byd-kroely.fr/",
-    "checked_at": "2026-11-30T14:39:14.801276+00:00",
+    "checked_at": "2026-12-07T14:19:51.396434+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -517,7 +517,7 @@
   },
   {
     "url": "https://mercedes-kroely.fr/",
-    "checked_at": "2026-11-30T14:39:16.329446+00:00",
+    "checked_at": "2026-12-07T14:19:53.109098+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -544,7 +544,7 @@
   },
   {
     "url": "https://smart-kroely.fr/",
-    "checked_at": "2026-11-30T14:39:17.935028+00:00",
+    "checked_at": "2026-12-07T14:19:54.817522+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -566,12 +566,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://smart-kroely.fr/#organization\",\"name\":\"smart Kroely: Votre Concessionnaire de VÃ©hicules smart\",\"url\":\"https://smart-kroely.fr/\",\"logo\":\"https://smart-kroely.fr/img/smart-logo.svg\",\"image\":\"https://smart-kroely.fr/img/smart-logo.svg\",\"description\":\"DÃ©couvrez la smart #1Launch Edition* Notre smart #1 Premium pousse l\\u0027Ã©lÃ©gance et la connectivitÃ© encore plus loin, avec des avantages supplÃ©mentaires ...\",\"priceRange\":\"10\\u202F990 â¬ - 50\\u202F990 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"smart\"},\"telephone\":\"\\u002B33367722056\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"10 Rue Emile Mathis\",\"postalCode\":\"67800\",\"addressLocality\":\"Bischheim\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/SmartMetz/\",\"https://www.instagram.com/smart_kroely/\",\"https://www.youtube.com/@@GroupeKroely/featured\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Metz\"},{\"@type\":\"City\",\"name\":\"Mulhouse\"},{\"@type\":\"City\",\"name\":\"Nancy\"},{\"@type\":\"City\",\"name\":\"Bischheim\"},{\"@type\":\"City\",\"name\":\"Terville\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://smart-kroely.fr/concessions/smart-kroely-metz#dealer\",\"name\":\"smart Kroely Metz\",\"url\":\"https://smart-kroely.fr/concessions/smart-kroely-metz\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/smart-kroely/concessions/smart_concess_test_674904919.webp\",\"telephone\":\"\\u002B33387318585\",\"email\":\"leads@kroely.fr\",\"priceRange\":\"10\\u202F990 â¬ - 50\\u202F990 â¬\",\"parentOrganization\":{\"@id\":\"https://smart-kroely.fr/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"smart\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"94A Bd SolidaritÃ©\",\"postalCode\":\"57070\",\"addressLocality\":\"Metz\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"49.10697\",\"longitude\":\"6.23748\"}},{\"@type\":\"AutoDealer\",\"@id\":\"https://smart-kroely.fr/concessions/smart-kroely-mulhouse#dealer\",\"name\":\"smart Kroely Mulhouse\",\"url\":\"https://smart-kroely.fr/concessions/smart"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://smart-kroely.fr/#organization\",\"name\":\"smart Kroely: Votre Concessionnaire de VÃ©hicules smart\",\"url\":\"https://smart-kroely.fr/\",\"logo\":\"https://smart-kroely.fr/img/smart-logo.svg\",\"image\":\"https://smart-kroely.fr/img/smart-logo.svg\",\"description\":\"DÃ©couvrez la smart #1Launch Edition* Notre smart #1 Premium pousse l\\u0027Ã©lÃ©gance et la connectivitÃ© encore plus loin, avec des avantages supplÃ©mentaires ...\",\"priceRange\":\"16\\u202F489 â¬ - 50\\u202F990 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"smart\"},\"telephone\":\"\\u002B33367722056\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"10 Rue Emile Mathis\",\"postalCode\":\"67800\",\"addressLocality\":\"Bischheim\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/SmartMetz/\",\"https://www.instagram.com/smart_kroely/\",\"https://www.youtube.com/@@GroupeKroely/featured\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Metz\"},{\"@type\":\"City\",\"name\":\"Mulhouse\"},{\"@type\":\"City\",\"name\":\"Nancy\"},{\"@type\":\"City\",\"name\":\"Bischheim\"},{\"@type\":\"City\",\"name\":\"Terville\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://smart-kroely.fr/concessions/smart-kroely-metz#dealer\",\"name\":\"smart Kroely Metz\",\"url\":\"https://smart-kroely.fr/concessions/smart-kroely-metz\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/smart-kroely/concessions/smart_concess_test_674904919.webp\",\"telephone\":\"\\u002B33387318585\",\"email\":\"leads@kroely.fr\",\"priceRange\":\"16\\u202F489 â¬ - 50\\u202F990 â¬\",\"parentOrganization\":{\"@id\":\"https://smart-kroely.fr/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"smart\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"94A Bd SolidaritÃ©\",\"postalCode\":\"57070\",\"addressLocality\":\"Metz\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"49.10697\",\"longitude\":\"6.23748\"}},{\"@type\":\"AutoDealer\",\"@id\":\"https://smart-kroely.fr/concessions/smart-kroely-mulhouse#dealer\",\"name\":\"smart Kroely Mulhouse\",\"url\":\"https://smart-kroely.fr/concessions/smart"
     ]
   },
   {
     "url": "https://ok-occasionkroely.fr/",
-    "checked_at": "2026-11-30T14:39:19.523850+00:00",
+    "checked_at": "2026-12-07T14:19:56.520245+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -593,12 +593,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://ok-occasionkroely.fr/#organization\",\"name\":\"OK Occasion Kroely\",\"url\":\"https://ok-occasionkroely.fr/\",\"logo\":\"https://ok-occasionkroely.fr/img/logo-okoccasion.svg\",\"image\":\"https://ok-occasionkroely.fr/img/logo-okoccasion.svg\",\"description\":\"OK! Occasion - SpÃ©cialiste en voitures d\\u0027occasion - Groupe Kroely vous permet de trouver votre meilleur vÃ©hicule d\\u0027occasion au meilleur prix\",\"priceRange\":\"7\\u202F980 â¬ - 72\\u202F980 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"OK Occasion\"},\"telephone\":\"\\u002B33367807599\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"41 avenue du Rhin\",\"postalCode\":\"67000\",\"addressLocality\":\"Strasbourg\",\"addressCountry\":\"FR\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Sausheim\"},{\"@type\":\"City\",\"name\":\"Strasbourg\"},{\"@type\":\"City\",\"name\":\"Terville\"},{\"@type\":\"City\",\"name\":\"Haguenau\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://ok-occasionkroely.fr/concessions/ok-occasion-kroely-haguenau#dealer\",\"name\":\"OK ! Occasion Haguenau\",\"url\":\"https://ok-occasionkroely.fr/concessions/ok-occasion-kroely-haguenau\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/okoccasion/concessions/OK_Occasion_concession_1_20260911162848.webp\",\"telephone\":\"\\u002B33367707436\",\"email\":\"leads@kroely.fr\",\"priceRange\":\"7\\u202F980 â¬ - 72\\u202F980 â¬\",\"parentOrganization\":{\"@id\":\"https://ok-occasionkroely.fr/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"OK Occasion\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"4 rue Ettore Bugatti\",\"postalCode\":\"67500\",\"addressLocality\":\"Haguenau\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"48.79590\",\"longitude\":\"7.80367\"}},{\"@type\":\"AutoDealer\",\"@id\":\"https://ok-occasionkroely.fr/concessions/ok-occasion-kroely-mulhouse#dealer\",\"name\":\"OK ! Occasion Mulhouse\",\"url\":\"https://ok-occasionkroely.fr/concessions/ok-occasion-kroely-mulhouse\",\"image\":\"https://ok-occasionkroely.fr/img/logo-okoccasion.svg\",\"telephone\":\"\\u002"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://ok-occasionkroely.fr/#organization\",\"name\":\"OK Occasion Kroely\",\"url\":\"https://ok-occasionkroely.fr/\",\"logo\":\"https://ok-occasionkroely.fr/img/logo-okoccasion.svg\",\"image\":\"https://ok-occasionkroely.fr/img/logo-okoccasion.svg\",\"description\":\"OK! Occasion - SpÃ©cialiste en voitures d\\u0027occasion - Groupe Kroely vous permet de trouver votre meilleur vÃ©hicule d\\u0027occasion au meilleur prix\",\"priceRange\":\"7\\u202F980 â¬ - 71\\u202F980 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"OK Occasion\"},\"telephone\":\"\\u002B33367807599\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"41 avenue du Rhin\",\"postalCode\":\"67000\",\"addressLocality\":\"Strasbourg\",\"addressCountry\":\"FR\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Sausheim\"},{\"@type\":\"City\",\"name\":\"Strasbourg\"},{\"@type\":\"City\",\"name\":\"Terville\"},{\"@type\":\"City\",\"name\":\"Haguenau\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://ok-occasionkroely.fr/concessions/ok-occasion-kroely-haguenau#dealer\",\"name\":\"OK ! Occasion Haguenau\",\"url\":\"https://ok-occasionkroely.fr/concessions/ok-occasion-kroely-haguenau\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/okoccasion/concessions/OK_Occasion_concession_1_20260911162848.webp\",\"telephone\":\"\\u002B33367707436\",\"email\":\"leads@kroely.fr\",\"priceRange\":\"7\\u202F980 â¬ - 71\\u202F980 â¬\",\"parentOrganization\":{\"@id\":\"https://ok-occasionkroely.fr/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"OK Occasion\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"4 rue Ettore Bugatti\",\"postalCode\":\"67500\",\"addressLocality\":\"Haguenau\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"48.79590\",\"longitude\":\"7.80367\"}},{\"@type\":\"AutoDealer\",\"@id\":\"https://ok-occasionkroely.fr/concessions/ok-occasion-kroely-mulhouse#dealer\",\"name\":\"OK ! Occasion Mulhouse\",\"url\":\"https://ok-occasionkroely.fr/concessions/ok-occasion-kroely-mulhouse\",\"image\":\"https://ok-occasionkroely.fr/img/logo-okoccasion.svg\",\"telephone\":\"\\u002"
     ]
   },
   {
     "url": "https://bpmcars.fr/",
-    "checked_at": "2026-11-30T14:39:21.483577+00:00",
+    "checked_at": "2026-12-07T14:19:58.285520+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -620,12 +620,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmcars.fr/#organization\",\"name\":\"Achat voiture d\\u0027occasion : Nos meilleures offres\",\"url\":\"https://bpmcars.fr/\",\"logo\":\"https://bpmcars.fr/img/bpm-cars-logo-black.svg\",\"image\":\"https://bpmcars.fr/img/bpm-cars-logo-black.svg\",\"description\":\"Large choix de vÃ©hicules dâoccasion certifiÃ©s chez BPM Cars. Profitez de prix exclusifs en ligne et d\\u0027un achat en toute confiance. Explorez le stock !\",\"priceRange\":\"5\\u202F290 â¬ - 600\\u202F000 â¬\",\"telephone\":\"\\u002B33236106018\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"17 bis Rue Charles Durand\",\"postalCode\":\"18000\",\"addressLocality\":\"Bourges\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/bpmgroup2021/?_rdr\",\"https://www.instagram.com/bpmgroup.fr/\",\"https://www.linkedin.com/company/bpmgroup-fr/?originalSubdomain=fr\",\"https://www.youtube.com/channel/UC64BrUzFg_Jx9VrlBLYiVUQ?app=desktop\\u0026cbrd=1\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Laval\"},{\"@type\":\"City\",\"name\":\"Montrouge\"},{\"@type\":\"City\",\"name\":\"Amilly\"},{\"@type\":\"City\",\"name\":\"RezÃ©\"},{\"@type\":\"City\",\"name\":\"Saint-Nazaire\"},{\"@type\":\"City\",\"name\":\"Orvault\"},{\"@type\":\"City\",\"name\":\"Saint-Doulchard\"},{\"@type\":\"City\",\"name\":\"OrlÃ©ans\"},{\"@type\":\"City\",\"name\":\"ChÃ¢teauroux\"},{\"@type\":\"City\",\"name\":\"Issy-les-Moulineaux\"},{\"@type\":\"City\",\"name\":\"La Garenne-Colombes\"},{\"@type\":\"City\",\"name\":\"Le Kremlin-BicÃªtre\"},{\"@type\":\"City\",\"name\":\"Tours\"},{\"@type\":\"City\",\"name\":\"CerisÃ©\"},{\"@type\":\"City\",\"name\":\"Monaco\"},{\"@type\":\"City\",\"name\":\"Saint-Nicolas-de-Redon\"},{\"@type\":\"City\",\"name\":\"Le Mans\"},{\"@type\":\"City\",\"name\":\"Fleury-les-Aubrais\"},{\"@type\":\"City\",\"name\":\"Saint-Cyr-sur-Loire\"},{\"@type\":\"City\",\"name\":\"SablÃ©-sur-Sarthe\"},{\"@type\":\"City\",\"name\":\"Pruniers-en-Sologne\"},{\"@type\":\"City\",\"name\":\"La Teste-de-Buch\"},{\"@type\":\"City\",\"name\":\"La ChaussÃ©e-Saint-Victor\"},{\"@type\":\"City\",\"name\":\"Les Billaux\"},{\"@type\":\"City\",\"name\":\"BÃ¨gles\"},{\"@type\":\"City\",\"name\":\"MÃ©"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmcars.fr/#organization\",\"name\":\"Achat voiture d\\u0027occasion : Nos meilleures offres\",\"url\":\"https://bpmcars.fr/\",\"logo\":\"https://bpmcars.fr/img/bpm-cars-logo-black.svg\",\"image\":\"https://bpmcars.fr/img/bpm-cars-logo-black.svg\",\"description\":\"Large choix de vÃ©hicules dâoccasion certifiÃ©s chez BPM Cars. Profitez de prix exclusifs en ligne et d\\u0027un achat en toute confiance. Explorez le stock !\",\"priceRange\":\"5\\u202F290 â¬ - 1\\u202F620\\u202F000 â¬\",\"telephone\":\"\\u002B33236106018\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"17 bis Rue Charles Durand\",\"postalCode\":\"18000\",\"addressLocality\":\"Bourges\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/bpmgroup2021/?_rdr\",\"https://www.instagram.com/bpmgroup.fr/\",\"https://www.linkedin.com/company/bpmgroup-fr/?originalSubdomain=fr\",\"https://www.youtube.com/channel/UC64BrUzFg_Jx9VrlBLYiVUQ?app=desktop\\u0026cbrd=1\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Laval\"},{\"@type\":\"City\",\"name\":\"Montrouge\"},{\"@type\":\"City\",\"name\":\"Amilly\"},{\"@type\":\"City\",\"name\":\"RezÃ©\"},{\"@type\":\"City\",\"name\":\"Saint-Nazaire\"},{\"@type\":\"City\",\"name\":\"Orvault\"},{\"@type\":\"City\",\"name\":\"Saint-Doulchard\"},{\"@type\":\"City\",\"name\":\"OrlÃ©ans\"},{\"@type\":\"City\",\"name\":\"ChÃ¢teauroux\"},{\"@type\":\"City\",\"name\":\"Issy-les-Moulineaux\"},{\"@type\":\"City\",\"name\":\"La Garenne-Colombes\"},{\"@type\":\"City\",\"name\":\"Le Kremlin-BicÃªtre\"},{\"@type\":\"City\",\"name\":\"Tours\"},{\"@type\":\"City\",\"name\":\"CerisÃ©\"},{\"@type\":\"City\",\"name\":\"Monaco\"},{\"@type\":\"City\",\"name\":\"Saint-Nicolas-de-Redon\"},{\"@type\":\"City\",\"name\":\"Le Mans\"},{\"@type\":\"City\",\"name\":\"Fleury-les-Aubrais\"},{\"@type\":\"City\",\"name\":\"Saint-Cyr-sur-Loire\"},{\"@type\":\"City\",\"name\":\"SablÃ©-sur-Sarthe\"},{\"@type\":\"City\",\"name\":\"Pruniers-en-Sologne\"},{\"@type\":\"City\",\"name\":\"La Teste-de-Buch\"},{\"@type\":\"City\",\"name\":\"La ChaussÃ©e-Saint-Victor\"},{\"@type\":\"City\",\"name\":\"Les Billaux\"},{\"@type\":\"City\",\"name\":\"BÃ¨gles\"},{\"@type\":\"City\",\"nam"
     ]
   },
   {
     "url": "https://bpmcars.ch/",
-    "checked_at": "2026-11-30T14:39:23.425875+00:00",
+    "checked_at": "2026-12-07T14:20:00.521597+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -652,7 +652,7 @@
   },
   {
     "url": "https://bpmexclusive.com/",
-    "checked_at": "2026-11-30T14:39:25.672086+00:00",
+    "checked_at": "2026-12-07T14:20:02.608421+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -674,12 +674,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmexclusive.com/#organization\",\"name\":\"BPM Exclusive : Concessions automobiles de prestige\",\"url\":\"https://bpmexclusive.com/\",\"logo\":\"https://bpmexclusive.com/img/logo-bpm-exclusive.svg\",\"image\":\"https://bpmexclusive.com/img/logo-bpm-exclusive.svg\",\"description\":\"BPM Exclusive regroupe les plus grandes marques automobiles Ã  Monaco : Ferrari, Maserati, Bentley, Mercedes-Benz, Smart et vÃ©hicules dâoccasion.\",\"priceRange\":\"23\\u202F900 â¬ - 600\\u202F000 â¬\",\"telephone\":\"\\u002B33556162100\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"114 Avenue John Fitzgerald Kennedy\",\"postalCode\":\"33700\",\"addressLocality\":\"MÃ©rignac\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/bpmexclu\",\"https://www.instagram.com/bpm_exclusive/\",\"https://www.linkedin.com/company/bpm-exclusive/\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Monaco\"},{\"@type\":\"City\",\"name\":\"Cap-d\\u0027Ail\"},{\"@type\":\"City\",\"name\":\"MÃ©rignac\"},{\"@type\":\"City\",\"name\":\"Paris\"},{\"@type\":\"City\",\"name\":\"OrlÃ©ans\"},{\"@type\":\"City\",\"name\":\"Noville Switzerland\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmexclusive.com/concessions/bpm-exclusive-aston-martin-bordeaux#dealer\",\"name\":\"BPM Exclusive - Aston Martin Bordeaux\",\"url\":\"https://bpmexclusive.com/concessions/bpm-exclusive-aston-martin-bordeaux\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/bpm-exclusive/concessions/AM_Bordeaux___Grande_986991607.webp\",\"telephone\":\"\\u002B33556162100\",\"email\":\"contact@astonmartinbordeaux.com\",\"priceRange\":\"23\\u202F900 â¬ - 600\\u202F000 â¬\",\"parentOrganization\":{\"@id\":\"https://bpmexclusive.com/#organization\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"114 Avenue John Fitzgerald Kennedy\",\"postalCode\":\"33700\",\"addressLocality\":\"MÃ©rignac\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"44.83485\",\"longitude\":\"-0.69089\"}},{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmexclusive.com/concessions/bpm-exclusive-aston"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmexclusive.com/#organization\",\"name\":\"BPM Exclusive : Concessions automobiles de prestige\",\"url\":\"https://bpmexclusive.com/\",\"logo\":\"https://bpmexclusive.com/img/logo-bpm-exclusive.svg\",\"image\":\"https://bpmexclusive.com/img/logo-bpm-exclusive.svg\",\"description\":\"BPM Exclusive regroupe les plus grandes marques automobiles Ã  Monaco : Ferrari, Maserati, Bentley, Mercedes-Benz, Smart et vÃ©hicules dâoccasion.\",\"priceRange\":\"23\\u202F900 â¬ - 1\\u202F620\\u202F000 â¬\",\"telephone\":\"\\u002B33556162100\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"114 Avenue John Fitzgerald Kennedy\",\"postalCode\":\"33700\",\"addressLocality\":\"MÃ©rignac\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/bpmexclu\",\"https://www.instagram.com/bpm_exclusive/\",\"https://www.linkedin.com/company/bpm-exclusive/\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Monaco\"},{\"@type\":\"City\",\"name\":\"Cap-d\\u0027Ail\"},{\"@type\":\"City\",\"name\":\"MÃ©rignac\"},{\"@type\":\"City\",\"name\":\"Paris\"},{\"@type\":\"City\",\"name\":\"OrlÃ©ans\"},{\"@type\":\"City\",\"name\":\"Noville Switzerland\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmexclusive.com/concessions/bpm-exclusive-aston-martin-bordeaux#dealer\",\"name\":\"BPM Exclusive - Aston Martin Bordeaux\",\"url\":\"https://bpmexclusive.com/concessions/bpm-exclusive-aston-martin-bordeaux\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/bpm-exclusive/concessions/AM_Bordeaux___Grande_986991607.webp\",\"telephone\":\"\\u002B33556162100\",\"email\":\"contact@astonmartinbordeaux.com\",\"priceRange\":\"23\\u202F900 â¬ - 1\\u202F620\\u202F000 â¬\",\"parentOrganization\":{\"@id\":\"https://bpmexclusive.com/#organization\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"114 Avenue John Fitzgerald Kennedy\",\"postalCode\":\"33700\",\"addressLocality\":\"MÃ©rignac\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"44.83485\",\"longitude\":\"-0.69089\"}},{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmexclusive.com/concessions/bpm-e"
     ]
   },
   {
     "url": "https://bpmmotorbike.fr/",
-    "checked_at": "2026-11-30T14:39:27.909104+00:00",
+    "checked_at": "2026-12-07T14:20:05.140941+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -701,12 +701,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmmotorbike.fr/#organization\",\"name\":\"Concessions Ducati et Indian Motorcycle\",\"url\":\"https://bpmmotorbike.fr/\",\"logo\":\"https://bpmmotorbike.fr/img/logo-bpm-moto.svg\",\"image\":\"https://bpmmotorbike.fr/img/logo-bpm-moto.svg\",\"description\":\"BPM Motos. Notre site dÃ©diÃ© aux passionnÃ©s de moto. Trouvez des informations, des conseils et des actualitÃ©s pour vivre pleinement votre passion.\",\"priceRange\":\"3\\u202F690 â¬ - 89\\u202F000 â¬\",\"telephone\":\"\\u002B33238662121\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"802 Rue de la Bergeresse\",\"postalCode\":\"45160\",\"addressLocality\":\"Olivet\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://m.facebook.com/bpmgroup2021/\",\"https://www.instagram.com/bpmgroup.fr/\",\"https://www.linkedin.com/company/bpmgroup-fr/?originalSubdomain=fr\",\"https://www.youtube.com/channel/UC64BrUzFg_Jx9VrlBLYiVUQ?app=desktop\\u0026cbrd=1\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Le Mans\"},{\"@type\":\"City\",\"name\":\"Orvault\"},{\"@type\":\"City\",\"name\":\"Olivet\"},{\"@type\":\"City\",\"name\":\"Poitiers\"},{\"@type\":\"City\",\"name\":\"Vezin-le-Coquet\"},{\"@type\":\"City\",\"name\":\"Saint-Cyr-sur-Loire\"},{\"@type\":\"City\",\"name\":\"Theix-Noyalo\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmmotorbike.fr/concessions/benda-orleans#dealer\",\"name\":\"BPM Motorbike - Benda OrlÃ©ans\",\"url\":\"https://bpmmotorbike.fr/concessions/benda-orleans\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/bpm-moto/concessions/IMG_4871_scaled_1473392200.webp\",\"telephone\":\"\\u002B33238662121\",\"email\":\"benda-orleans@bpmgroup.fr\",\"priceRange\":\"3\\u202F690 â¬ - 89\\u202F000 â¬\",\"parentOrganization\":{\"@id\":\"https://bpmmotorbike.fr/#organization\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"802 Rue de la Bergeresse\",\"postalCode\":\"45160\",\"addressLocality\":\"Olivet\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"47.84633\",\"longitude\":\"1.91605\"}},{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmmotorbike.fr/concessions/be"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmmotorbike.fr/#organization\",\"name\":\"Concessions Ducati et Indian Motorcycle\",\"url\":\"https://bpmmotorbike.fr/\",\"logo\":\"https://bpmmotorbike.fr/img/logo-bpm-moto.svg\",\"image\":\"https://bpmmotorbike.fr/img/logo-bpm-moto.svg\",\"description\":\"BPM Motos. Notre site dÃ©diÃ© aux passionnÃ©s de moto. Trouvez des informations, des conseils et des actualitÃ©s pour vivre pleinement votre passion.\",\"priceRange\":\"3\\u202F490 â¬ - 89\\u202F000 â¬\",\"telephone\":\"\\u002B33238662121\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"802 Rue de la Bergeresse\",\"postalCode\":\"45160\",\"addressLocality\":\"Olivet\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://m.facebook.com/bpmgroup2021/\",\"https://www.instagram.com/bpmgroup.fr/\",\"https://www.linkedin.com/company/bpmgroup-fr/?originalSubdomain=fr\",\"https://www.youtube.com/channel/UC64BrUzFg_Jx9VrlBLYiVUQ?app=desktop\\u0026cbrd=1\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Le Mans\"},{\"@type\":\"City\",\"name\":\"Orvault\"},{\"@type\":\"City\",\"name\":\"Olivet\"},{\"@type\":\"City\",\"name\":\"Poitiers\"},{\"@type\":\"City\",\"name\":\"Vezin-le-Coquet\"},{\"@type\":\"City\",\"name\":\"Saint-Cyr-sur-Loire\"},{\"@type\":\"City\",\"name\":\"Theix-Noyalo\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmmotorbike.fr/concessions/benda-orleans#dealer\",\"name\":\"BPM Motorbike - Benda OrlÃ©ans\",\"url\":\"https://bpmmotorbike.fr/concessions/benda-orleans\",\"image\":\"https://s3-sxb.aci-cloud.com/prod/bpm-moto/concessions/IMG_4871_scaled_1473392200.webp\",\"telephone\":\"\\u002B33238662121\",\"email\":\"benda-orleans@bpmgroup.fr\",\"priceRange\":\"3\\u202F490 â¬ - 89\\u202F000 â¬\",\"parentOrganization\":{\"@id\":\"https://bpmmotorbike.fr/#organization\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"802 Rue de la Bergeresse\",\"postalCode\":\"45160\",\"addressLocality\":\"Olivet\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"47.84633\",\"longitude\":\"1.91605\"}},{\"@type\":\"AutoDealer\",\"@id\":\"https://bpmmotorbike.fr/concessions/be"
     ]
   },
   {
     "url": "https://bpmagri.fr/",
-    "checked_at": "2026-11-30T14:39:29.626217+00:00",
+    "checked_at": "2026-12-07T14:20:06.977576+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -733,7 +733,7 @@
   },
   {
     "url": "https://bpmpro.fr/",
-    "checked_at": "2026-11-30T14:39:32.090864+00:00",
+    "checked_at": "2026-12-07T14:20:08.961537+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -760,7 +760,7 @@
   },
   {
     "url": "https://astonmartinbordeaux.com/",
-    "checked_at": "2026-11-30T14:39:34.282239+00:00",
+    "checked_at": "2026-12-07T14:20:11.362959+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -782,12 +782,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartinbordeaux.com/#organization\",\"name\":\"BPM Aston Martin Bordeaux : Voitures de Luxe, Sport \\u0026 SUV\",\"url\":\"https://astonmartinbordeaux.com/\",\"logo\":\"https://astonmartinbordeaux.com/img/apple-touch-icon.png\",\"image\":\"https://astonmartinbordeaux.com/img/apple-touch-icon.png\",\"description\":\"DÃ©couvrez BPM Aston Martin Bordeaux et ses modÃ¨les emblÃ©matiques : voitures de sport, GT et SUV Aston Martin, en neuf comme en occasion certifiÃ©e.\",\"priceRange\":\"58\\u202F900 â¬ - 469\\u202F835 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Aston Martin\"},\"telephone\":\"\\u002B33556162100\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"114 Avenue John Fitzgerald Kennedy\",\"postalCode\":\"33700\",\"addressLocality\":\"MÃ©rignac\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/bpmgroup2021/?_rdr\",\"https://www.instagram.com/bpmgroup.fr/\",\"https://www.linkedin.com/company/bpmgroup-fr/?originalSubdomain=fr\",\"https://www.youtube.com/channel/UC64BrUzFg_Jx9VrlBLYiVUQ?app=desktop\\u0026cbrd=1\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"MÃ©rignac\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartinbordeaux.com/concessions/aston-martin-bordeaux#dealer\",\"name\":\"Aston Martin Bordeaux\",\"url\":\"https://astonmartinbordeaux.com/concessions/aston-martin-bordeaux\",\"image\":\"https://astonmartinbordeaux.com/img/apple-touch-icon.png\",\"telephone\":\"\\u002B33556162100\",\"email\":\"contact@astonmartinbordeaux.com\",\"priceRange\":\"58\\u202F900 â¬ - 469\\u202F835 â¬\",\"parentOrganization\":{\"@id\":\"https://astonmartinbordeaux.com/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"Aston Martin\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"114 Avenue John Fitzgerald Kennedy\",\"postalCode\":\"33700\",\"addressLocality\":\"MÃ©rignac\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"44.83485\",\"longitude\":\"-0.69089\"}}]},{\"@type\":\"WebSite\",\"@id\":\"https://astonmartinbordeaux.com/#website\",\"url\":\"https://astonm"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartinbordeaux.com/#organization\",\"name\":\"BPM Aston Martin Bordeaux : Voitures de Luxe, Sport \\u0026 SUV\",\"url\":\"https://astonmartinbordeaux.com/\",\"logo\":\"https://astonmartinbordeaux.com/img/apple-touch-icon.png\",\"image\":\"https://astonmartinbordeaux.com/img/apple-touch-icon.png\",\"description\":\"DÃ©couvrez BPM Aston Martin Bordeaux et ses modÃ¨les emblÃ©matiques : voitures de sport, GT et SUV Aston Martin, en neuf comme en occasion certifiÃ©e.\",\"priceRange\":\"109\\u202F550 â¬ - 1\\u202F200\\u202F000 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Aston Martin\"},\"telephone\":\"\\u002B33556162100\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"114 Avenue John Fitzgerald Kennedy\",\"postalCode\":\"33700\",\"addressLocality\":\"MÃ©rignac\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/bpmgroup2021/?_rdr\",\"https://www.instagram.com/bpmgroup.fr/\",\"https://www.linkedin.com/company/bpmgroup-fr/?originalSubdomain=fr\",\"https://www.youtube.com/channel/UC64BrUzFg_Jx9VrlBLYiVUQ?app=desktop\\u0026cbrd=1\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"MÃ©rignac\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartinbordeaux.com/concessions/aston-martin-bordeaux#dealer\",\"name\":\"Aston Martin Bordeaux\",\"url\":\"https://astonmartinbordeaux.com/concessions/aston-martin-bordeaux\",\"image\":\"https://astonmartinbordeaux.com/img/apple-touch-icon.png\",\"telephone\":\"\\u002B33556162100\",\"email\":\"contact@astonmartinbordeaux.com\",\"priceRange\":\"109\\u202F550 â¬ - 1\\u202F200\\u202F000 â¬\",\"parentOrganization\":{\"@id\":\"https://astonmartinbordeaux.com/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"Aston Martin\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"114 Avenue John Fitzgerald Kennedy\",\"postalCode\":\"33700\",\"addressLocality\":\"MÃ©rignac\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"44.83485\",\"longitude\":\"-0.69089\"}}]},{\"@type\":\"WebSite\",\"@id\":\"https://astonmartinbordeaux.com/#website\",\"url\""
     ]
   },
   {
     "url": "https://astonmartin-monaco.com/",
-    "checked_at": "2026-11-30T14:39:35.930289+00:00",
+    "checked_at": "2026-12-07T14:20:13.061379+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -809,12 +809,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartin-monaco.com/#organization\",\"name\":\"Aston Martin Monaco : ModÃ¨les Neufs \\u0026 dâOccasion - BPM\",\"url\":\"https://astonmartin-monaco.com/\",\"logo\":\"https://astonmartin-monaco.com/img/apple-touch-icon.png\",\"image\":\"https://astonmartin-monaco.com/img/apple-touch-icon.png\",\"description\":\"DÃ©couvrez Aston Martin Monaco : DB12, Vantage, Vanquish, DBX et autres modÃ¨les neufs et dâoccasion certifiÃ©s. Configurez votre Aston Martin.\",\"priceRange\":\"139\\u202F000 â¬ - 518\\u202F000 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Aston Martin\"},\"telephone\":\"\\u002B37797978650\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"5 Avenue Princesse Grace\",\"postalCode\":\"98000\",\"addressLocality\":\"Monaco\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.instagram.com/astonmartinmonaco/\",\"https://www.linkedin.com/company/aston-martin-monaco?originalSubdomain=mc\",\"https://www.youtube.com/channel/UC64BrUzFg_Jx9VrlBLYiVUQ?app=desktop\\u0026cbrd=1\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Monaco\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartin-monaco.com/concessions/aston-martin-monaco#dealer\",\"name\":\"Aston Martin Monaco\",\"url\":\"https://astonmartin-monaco.com/concessions/aston-martin-monaco\",\"image\":\"https://astonmartin-monaco.com/img/apple-touch-icon.png\",\"telephone\":\"\\u002B37797978650\",\"email\":\"bpmexclusive-aston-monaco-vnvo@bpmgroup.fr\",\"priceRange\":\"139\\u202F000 â¬ - 518\\u202F000 â¬\",\"parentOrganization\":{\"@id\":\"https://astonmartin-monaco.com/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"Aston Martin\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"5 Avenue Princesse Grace\",\"postalCode\":\"98000\",\"addressLocality\":\"Monaco\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"43.74257\",\"longitude\":\"7.43034\"}}]},{\"@type\":\"WebSite\",\"@id\":\"https://astonmartin-monaco.com/#website\",\"url\":\"https://astonmartin-monaco.com/\",\"name\":\"Aston Martin Monaco : ModÃ¨les Neufs \\u0026"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartin-monaco.com/#organization\",\"name\":\"Aston Martin Monaco : ModÃ¨les Neufs \\u0026 dâOccasion - BPM\",\"url\":\"https://astonmartin-monaco.com/\",\"logo\":\"https://astonmartin-monaco.com/img/apple-touch-icon.png\",\"image\":\"https://astonmartin-monaco.com/img/apple-touch-icon.png\",\"description\":\"DÃ©couvrez Aston Martin Monaco : DB12, Vantage, Vanquish, DBX et autres modÃ¨les neufs et dâoccasion certifiÃ©s. Configurez votre Aston Martin.\",\"priceRange\":\"134\\u202F900 â¬ - 499\\u202F000 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Aston Martin\"},\"telephone\":\"\\u002B37797978650\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"5 Avenue Princesse Grace\",\"postalCode\":\"98000\",\"addressLocality\":\"Monaco\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.instagram.com/astonmartinmonaco/\",\"https://www.linkedin.com/company/aston-martin-monaco?originalSubdomain=mc\",\"https://www.youtube.com/channel/UC64BrUzFg_Jx9VrlBLYiVUQ?app=desktop\\u0026cbrd=1\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Monaco\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartin-monaco.com/concessions/aston-martin-monaco#dealer\",\"name\":\"Aston Martin Monaco\",\"url\":\"https://astonmartin-monaco.com/concessions/aston-martin-monaco\",\"image\":\"https://astonmartin-monaco.com/img/apple-touch-icon.png\",\"telephone\":\"\\u002B37797978650\",\"email\":\"bpmexclusive-aston-monaco-vnvo@bpmgroup.fr\",\"priceRange\":\"134\\u202F900 â¬ - 499\\u202F000 â¬\",\"parentOrganization\":{\"@id\":\"https://astonmartin-monaco.com/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"Aston Martin\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"5 Avenue Princesse Grace\",\"postalCode\":\"98000\",\"addressLocality\":\"Monaco\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"43.74257\",\"longitude\":\"7.43034\"}}]},{\"@type\":\"WebSite\",\"@id\":\"https://astonmartin-monaco.com/#website\",\"url\":\"https://astonmartin-monaco.com/\",\"name\":\"Aston Martin Monaco : ModÃ¨les Neufs \\u0026"
     ]
   },
   {
     "url": "https://astonmartinparis.com/",
-    "checked_at": "2026-11-30T14:39:37.584191+00:00",
+    "checked_at": "2026-12-07T14:20:14.754874+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -836,12 +836,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartinparis.com/#organization\",\"name\":\"Aston Martin Paris\",\"url\":\"https://astonmartinparis.com/\",\"logo\":\"https://astonmartinparis.com/img/apple-touch-icon.png\",\"image\":\"https://astonmartinparis.com/img/apple-touch-icon.png\",\"description\":\"BPM Aston Martin Paris vous accompagne dans lâachat de votre Aston Martin neuve ou dâoccasion certifiÃ©e, avec des modÃ¨les configurables sur mesure\",\"priceRange\":\"92\\u202F900 â¬ - 525\\u202F000 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Aston Martin\"},\"telephone\":\"\\u002B33153867272\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"6 Rue de la Cavalerie\",\"postalCode\":\"75015\",\"addressLocality\":\"Paris\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/bpmgroup2021/?_rdr\",\"https://www.instagram.com/bpmgroup.fr/\",\"https://www.linkedin.com/company/bpmgroup-fr/?originalSubdomain=fr\",\"https://www.youtube.com/channel/UC64BrUzFg_Jx9VrlBLYiVUQ?app=desktop\\u0026cbrd=1\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Paris\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartinparis.com/concessions/aston-martin-paris-rive-gauche#dealer\",\"name\":\"BPM Exclusive - Aston Martin Paris Cavalerie\",\"url\":\"https://astonmartinparis.com/concessions/aston-martin-paris-rive-gauche\",\"image\":\"https://astonmartinparis.com/img/apple-touch-icon.png\",\"telephone\":\"\\u002B33153867272\",\"email\":\"contact@astonmartinparis.com\",\"priceRange\":\"92\\u202F900 â¬ - 525\\u202F000 â¬\",\"parentOrganization\":{\"@id\":\"https://astonmartinparis.com/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"Aston Martin\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"6 Rue de la Cavalerie\",\"postalCode\":\"75015\",\"addressLocality\":\"Paris\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"48.84973\",\"longitude\":\"2.30050\"}},{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartinparis.com/concessions/aston-martin-paris-rive-droite#dealer\",\"name\":\"BPM Exclusive - Aston Martin Paris Ãtoil"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartinparis.com/#organization\",\"name\":\"Aston Martin Paris\",\"url\":\"https://astonmartinparis.com/\",\"logo\":\"https://astonmartinparis.com/img/apple-touch-icon.png\",\"image\":\"https://astonmartinparis.com/img/apple-touch-icon.png\",\"description\":\"BPM Aston Martin Paris vous accompagne dans lâachat de votre Aston Martin neuve ou dâoccasion certifiÃ©e, avec des modÃ¨les configurables sur mesure\",\"priceRange\":\"92\\u202F900 â¬ - 520\\u202F000 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Aston Martin\"},\"telephone\":\"\\u002B33153867272\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"6 Rue de la Cavalerie\",\"postalCode\":\"75015\",\"addressLocality\":\"Paris\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/bpmgroup2021/?_rdr\",\"https://www.instagram.com/bpmgroup.fr/\",\"https://www.linkedin.com/company/bpmgroup-fr/?originalSubdomain=fr\",\"https://www.youtube.com/channel/UC64BrUzFg_Jx9VrlBLYiVUQ?app=desktop\\u0026cbrd=1\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Paris\"}],\"subOrganization\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartinparis.com/concessions/aston-martin-paris-rive-gauche#dealer\",\"name\":\"BPM Exclusive - Aston Martin Paris Cavalerie\",\"url\":\"https://astonmartinparis.com/concessions/aston-martin-paris-rive-gauche\",\"image\":\"https://astonmartinparis.com/img/apple-touch-icon.png\",\"telephone\":\"\\u002B33153867272\",\"email\":\"contact@astonmartinparis.com\",\"priceRange\":\"92\\u202F900 â¬ - 520\\u202F000 â¬\",\"parentOrganization\":{\"@id\":\"https://astonmartinparis.com/#organization\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"Aston Martin\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"6 Rue de la Cavalerie\",\"postalCode\":\"75015\",\"addressLocality\":\"Paris\",\"addressCountry\":\"FR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"48.84973\",\"longitude\":\"2.30050\"}},{\"@type\":\"AutoDealer\",\"@id\":\"https://astonmartinparis.com/concessions/aston-martin-paris-rive-droite#dealer\",\"name\":\"BPM Exclusive - Aston Martin Paris Ãtoil"
     ]
   },
   {
     "url": "https://www.groupe-lempereur.com/",
-    "checked_at": "2026-11-30T14:39:39.229226+00:00",
+    "checked_at": "2026-12-07T14:20:16.451885+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -868,7 +868,7 @@
   },
   {
     "url": "https://mercedes-emb.fr/",
-    "checked_at": "2026-11-30T14:39:41.323884+00:00",
+    "checked_at": "2026-12-07T14:20:18.802006+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -895,7 +895,7 @@
   },
   {
     "url": "https://autoshop.fr/",
-    "checked_at": "2026-11-30T14:39:43.422756+00:00",
+    "checked_at": "2026-12-07T14:20:21.355638+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -917,12 +917,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://autoshop.fr/#organization\",\"name\":\"Autoshop\\u00A0: Votre expert en voitures d\\u0027occasion\",\"url\":\"https://autoshop.fr/\",\"logo\":\"https://autoshop.fr/img/logo-autoshop.svg\",\"image\":\"https://autoshop.fr/img/logo-autoshop.svg\",\"description\":\"DÃ©couvrez notre vaste sÃ©lection de vÃ©hicules d\\u0027occasion inspectÃ©s et certifiÃ©s. Profitez des services personnalisÃ©s sur Autoshop.\",\"priceRange\":\"3\\u202F690 â¬ - 300\\u202F098 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Autoshop\"},\"telephone\":\"\\u002B33236106018\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"17 bis Rue Charles Durand\",\"postalCode\":\"18000\",\"addressLocality\":\"Bourges\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/autoshoppointfr/\",\"https://www.instagram.com/autoshop.fr/\",\"https://www.linkedin.com/company/bpmgroup-fr/?originalSubdomain=fr\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Bourges\"},{\"@type\":\"City\",\"name\":\"Chambray-les-Tours\"},{\"@type\":\"City\",\"name\":\"OrlÃ©ans\"},{\"@type\":\"City\",\"name\":\"Saint-Doulchard\"},{\"@type\":\"City\",\"name\":\"ChÃ¢teauroux\"},{\"@type\":\"City\",\"name\":\"Issy-les-Moulineaux\"},{\"@type\":\"City\",\"name\":\"La Garenne-Colombes\"},{\"@type\":\"City\",\"name\":\"Le Kremlin-BicÃªtre\"},{\"@type\":\"City\",\"name\":\"Amilly\"},{\"@type\":\"City\",\"name\":\"Saint-Sulpice-sur-Risle\"},{\"@type\":\"City\",\"name\":\"Laval\"},{\"@type\":\"City\",\"name\":\"Montrouge\"},{\"@type\":\"City\",\"name\":\"Le Mans\"},{\"@type\":\"City\",\"name\":\"RezÃ©\"},{\"@type\":\"City\",\"name\":\"Saint-Nazaire\"},{\"@type\":\"City\",\"name\":\"Orvault\"},{\"@type\":\"City\",\"name\":\"Redon\"},{\"@type\":\"City\",\"name\":\"CerisÃ©\"},{\"@type\":\"City\",\"name\":\"La Teste-de-Buch\"},{\"@type\":\"City\",\"name\":\"La ChaussÃ©e-Saint-Victor\"},{\"@type\":\"City\",\"name\":\"BÃ¨gles\"},{\"@type\":\"City\",\"name\":\"MÃ©rignac\"},{\"@type\":\"City\",\"name\":\"Les Billaux\"},{\"@type\":\"City\",\"name\":\"Monaco\"},{\"@type\":\"City\",\"name\":\"Fleury-les-Aubray\"},{\"@type\":\"City\",\"name\":\"Pruniers-en-Sologne\"},{\"@type\":\"City\",\"name\":\"SablÃ©-sur-Sarthe\"},{\"@type\":\"City\",\"name\":"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"AutoDealer\",\"@id\":\"https://autoshop.fr/#organization\",\"name\":\"Autoshop\\u00A0: Votre expert en voitures d\\u0027occasion\",\"url\":\"https://autoshop.fr/\",\"logo\":\"https://autoshop.fr/img/logo-autoshop.svg\",\"image\":\"https://autoshop.fr/img/logo-autoshop.svg\",\"description\":\"DÃ©couvrez notre vaste sÃ©lection de vÃ©hicules d\\u0027occasion inspectÃ©s et certifiÃ©s. Profitez des services personnalisÃ©s sur Autoshop.\",\"priceRange\":\"3\\u202F490 â¬ - 300\\u202F098 â¬\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Autoshop\"},\"telephone\":\"\\u002B33236106018\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"17 bis Rue Charles Durand\",\"postalCode\":\"18000\",\"addressLocality\":\"Bourges\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/autoshoppointfr/\",\"https://www.instagram.com/autoshop.fr/\",\"https://www.linkedin.com/company/bpmgroup-fr/?originalSubdomain=fr\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Bourges\"},{\"@type\":\"City\",\"name\":\"Chambray-les-Tours\"},{\"@type\":\"City\",\"name\":\"OrlÃ©ans\"},{\"@type\":\"City\",\"name\":\"Saint-Doulchard\"},{\"@type\":\"City\",\"name\":\"ChÃ¢teauroux\"},{\"@type\":\"City\",\"name\":\"Issy-les-Moulineaux\"},{\"@type\":\"City\",\"name\":\"La Garenne-Colombes\"},{\"@type\":\"City\",\"name\":\"Le Kremlin-BicÃªtre\"},{\"@type\":\"City\",\"name\":\"Amilly\"},{\"@type\":\"City\",\"name\":\"Saint-Sulpice-sur-Risle\"},{\"@type\":\"City\",\"name\":\"Laval\"},{\"@type\":\"City\",\"name\":\"Montrouge\"},{\"@type\":\"City\",\"name\":\"Le Mans\"},{\"@type\":\"City\",\"name\":\"RezÃ©\"},{\"@type\":\"City\",\"name\":\"Saint-Nazaire\"},{\"@type\":\"City\",\"name\":\"Orvault\"},{\"@type\":\"City\",\"name\":\"Redon\"},{\"@type\":\"City\",\"name\":\"CerisÃ©\"},{\"@type\":\"City\",\"name\":\"La Teste-de-Buch\"},{\"@type\":\"City\",\"name\":\"La ChaussÃ©e-Saint-Victor\"},{\"@type\":\"City\",\"name\":\"BÃ¨gles\"},{\"@type\":\"City\",\"name\":\"MÃ©rignac\"},{\"@type\":\"City\",\"name\":\"Les Billaux\"},{\"@type\":\"City\",\"name\":\"Monaco\"},{\"@type\":\"City\",\"name\":\"Fleury-les-Aubray\"},{\"@type\":\"City\",\"name\":\"Pruniers-en-Sologne\"},{\"@type\":\"City\",\"name\":\"SablÃ©-sur-Sarthe\"},{\"@type\":\"City\",\"name\":"
     ]
   },
   {
     "url": "https://amplitude-auto.com/",
-    "checked_at": "2026-11-30T14:39:45.748593+00:00",
+    "checked_at": "2026-12-07T14:20:23.582934+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
@@ -945,12 +945,12 @@
     "register_tool_call": false,
     "any_webmcp_signal": false,
     "raw_jsonld_preview": [
-      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://www.amplitude-auto.com/#organization\",\"name\":\"Amplitude Auto\",\"url\":\"https://www.amplitude-auto.com/\",\"logo\":\"https://www.amplitude-auto.com/img/logo-amplitude-black.webp\",\"image\":\"https://www.amplitude-auto.com/img/logo-amplitude-black.webp\",\"description\":\"Amplitude Auto regroupe ses concessions automobiles et propose des vÃ©hicules neufs et dâoccasion, des offres et services automobiles dans plusieurs villes\",\"priceRange\":\"7\\u202F599 â¬ - 169\\u202F989 â¬\",\"telephone\":\"\\u002B33380582032\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"12-14 rue des Ardennes\",\"postalCode\":\"21000\",\"addressLocality\":\"Dijon\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/groupeamplitude/\",\"https://www.instagram.com/groupeamplitude/?hl=fr\",\"https://linkedin.com/company/groupe-amplitude-automobile\",\"https://www.tiktok.com/discover/amplitude-groupe\",\"https://www.youtube.com/@groupeamplitude955\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Saint-Maur\"},{\"@type\":\"City\",\"name\":\"Auxerre\"},{\"@type\":\"City\",\"name\":\"Beaune\"},{\"@type\":\"City\",\"name\":\"BesanÃ§on\"},{\"@type\":\"City\",\"name\":\"Saint-Doulchard\"},{\"@type\":\"City\",\"name\":\"Chaumont\"},{\"@type\":\"City\",\"name\":\"Dijon\"},{\"@type\":\"City\",\"name\":\"Dole\"},{\"@type\":\"City\",\"name\":\"Gien\"},{\"@type\":\"City\",\"name\":\"Lons-le-Saulnier\"},{\"@type\":\"City\",\"name\":\"Amilly\"},{\"@type\":\"City\",\"name\":\"Varennes-Vauzelles\"},{\"@type\":\"City\",\"name\":\"Fleury-les-Aubrais\"},{\"@type\":\"City\",\"name\":\"Olivet\"},{\"@type\":\"City\",\"name\":\"Oyonnax\"},{\"@type\":\"City\",\"name\":\"Saint-Claude\"},{\"@type\":\"City\",\"name\":\"Maillot\"},{\"@type\":\"City\",\"name\":\"Barberey-Saint-Sulpice\"},{\"@type\":\"City\",\"name\":\"ChenÃ´ve\"},{\"@type\":\"City\",\"name\":\"Brie-Comte-Robert\"},{\"@type\":\"City\",\"name\":\"Jaux\"},{\"@type\":\"City\",\"name\":\"Vert-Saint-Denis\"},{\"@type\":\"City\",\"name\":\"Reims\"},{\"@type\":\"City\",\"name\":\"Charleville-MÃ©ziÃ¨res\"},{\"@type\":\"City\",\"name\":\"Samoreau\"},{\"@type\":\"City\",\"name\":\"Mareuil-lÃ¨s-Meaux\"},{\"@type\":\"City\",\"n"
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://www.amplitude-auto.com/#organization\",\"name\":\"Amplitude Auto\",\"url\":\"https://www.amplitude-auto.com/\",\"logo\":\"https://www.amplitude-auto.com/img/logo-amplitude-black.webp\",\"image\":\"https://www.amplitude-auto.com/img/logo-amplitude-black.webp\",\"description\":\"Amplitude Auto regroupe ses concessions automobiles et propose des vÃ©hicules neufs et dâoccasion, des offres et services automobiles dans plusieurs villes\",\"priceRange\":\"6\\u202F999 â¬ - 198\\u202F500 â¬\",\"telephone\":\"\\u002B33380582032\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"12-14 rue des Ardennes\",\"postalCode\":\"21000\",\"addressLocality\":\"Dijon\",\"addressCountry\":\"FR\"},\"sameAs\":[\"https://www.facebook.com/groupeamplitude/\",\"https://www.instagram.com/groupeamplitude/?hl=fr\",\"https://linkedin.com/company/groupe-amplitude-automobile\",\"https://www.tiktok.com/discover/amplitude-groupe\",\"https://www.youtube.com/@groupeamplitude955\"],\"areaServed\":[{\"@type\":\"City\",\"name\":\"Saint-Maur\"},{\"@type\":\"City\",\"name\":\"Auxerre\"},{\"@type\":\"City\",\"name\":\"Beaune\"},{\"@type\":\"City\",\"name\":\"BesanÃ§on\"},{\"@type\":\"City\",\"name\":\"Saint-Doulchard\"},{\"@type\":\"City\",\"name\":\"Chaumont\"},{\"@type\":\"City\",\"name\":\"Dijon\"},{\"@type\":\"City\",\"name\":\"Dole\"},{\"@type\":\"City\",\"name\":\"Gien\"},{\"@type\":\"City\",\"name\":\"Lons-le-Saulnier\"},{\"@type\":\"City\",\"name\":\"Amilly\"},{\"@type\":\"City\",\"name\":\"Varennes-Vauzelles\"},{\"@type\":\"City\",\"name\":\"Fleury-les-Aubrais\"},{\"@type\":\"City\",\"name\":\"Olivet\"},{\"@type\":\"City\",\"name\":\"Oyonnax\"},{\"@type\":\"City\",\"name\":\"Saint-Claude\"},{\"@type\":\"City\",\"name\":\"Maillot\"},{\"@type\":\"City\",\"name\":\"Barberey-Saint-Sulpice\"},{\"@type\":\"City\",\"name\":\"ChenÃ´ve\"},{\"@type\":\"City\",\"name\":\"Brie-Comte-Robert\"},{\"@type\":\"City\",\"name\":\"Jaux\"},{\"@type\":\"City\",\"name\":\"Vert-Saint-Denis\"},{\"@type\":\"City\",\"name\":\"Reims\"},{\"@type\":\"City\",\"name\":\"Charleville-MÃ©ziÃ¨res\"},{\"@type\":\"City\",\"name\":\"Samoreau\"},{\"@type\":\"City\",\"name\":\"Mareuil-lÃ¨s-Meaux\"},{\"@type\":\"City\",\"n"
     ]
   },
   {
     "url": "https://lfaid.fr/",
-    "checked_at": "2026-11-30T14:39:48.227643+00:00",
+    "checked_at": "2026-12-07T14:20:26.969169+00:00",
     "http_status": 200,
     "jsonld_script_count": 1,
     "schema_types_found": [
